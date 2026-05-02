@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cogent Edge | Careers Built by humans, Future Built Faster</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        base: '#050505', /* True deep dark from your image */
+                        accentPurple: '#a855f7',
+                        accentTeal: '#2dd4bf',
+                        mutedGold: '#d97706',
+                        dangerRed: '#ef4444'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #050505;
+            color: #ffffff;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        /* The specific vibrant gradient from your image */
+        .text-gradient-vibrant {
+            background: linear-gradient(to right, #a855f7, #2dd4bf);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Clean, subtle cards instead of heavy glassmorphism */
+        .clean-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+        }
+        .clean-card:hover {
+            background: rgba(255, 255, 255, 0.03);
+            border-color: rgba(255, 255, 255, 0.15);
+            transform: translateY(-4px);
+        }
+
+        /* Smooth Reveal Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+
+        /* Timeline Line */
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 23px;
+            width: 1px;
+            background: rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="selection:bg-accentPurple selection:text-white">
+
+    <nav class="w-full fixed top-0 z-50 bg-[#050505]/90 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="font-bold text-xl tracking-tight flex items-center gap-2">
+                <i class="fa-solid fa-layer-group text-accentTeal"></i>
+                Cogent <span class="text-accentTeal font-normal">Edge</span>
+            </div>
+            <a href="#" class="px-6 py-2 text-sm font-medium bg-transparent hover:bg-white/10 border border-white/20 rounded-full transition-colors duration-300">Login</a>
+        </div>
+    </nav>
+
+    <header class="relative pt-40 pb-20 md:pt-52 md:pb-24 px-6 flex flex-col items-center justify-center min-h-[85vh]">
+        <div class="max-w-[850px] mx-auto text-center reveal">
+            
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 mb-8 rounded-full border border-white/10 bg-white/[0.02] font-mono text-[11px] sm:text-xs text-accentTeal tracking-[0.15em] uppercase">
+                A Cogent Infotech Company
+            </div>
+            
+            <h1 class="text-[2.75rem] sm:text-5xl md:text-[4.5rem] font-bold tracking-tight leading-[1.1] mb-8">
+                Careers Built <span class="text-gradient-vibrant">by humans,</span><br>
+                Future Built <span class="text-gradient-vibrant">Faster.</span>
+            </h1>
+            
+            <p class="text-[1.05rem] md:text-xl text-gray-400 mb-10 max-w-3xl mx-auto leading-relaxed">
+                Job hunting is the loneliest grind. You’re spending hours tailoring resumes, only to be filtered out by an algorithm before a human ever sees your name. It’s time to stop fighting the ATS alone. We are your elite corner team—we apply, we prepare you, and we upskill you.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
+                <a href="#isa" class="w-full sm:w-auto px-8 py-3.5 bg-white text-black font-semibold rounded-full hover:bg-gray-200 transition text-sm sm:text-base">
+                    Get Your Edge (Zero Upfront Cost)
+                </a>
+                <a href="#pricing" class="w-full sm:w-auto px-8 py-3.5 bg-transparent border border-white/20 text-white font-medium rounded-full hover:bg-white/5 transition text-sm sm:text-base">
+                    Explore Micro-Courses
+                </a>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 pt-10 border-t border-white/10 max-w-4xl mx-auto mt-10">
+                <div>
+                    <div class="text-3xl font-bold text-white mb-1">15+</div>
+                    <div class="text-xs text-gray-500 uppercase tracking-wider font-mono">Years Exp</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-white mb-1">1,650+</div>
+                    <div class="text-xs text-gray-500 uppercase tracking-wider font-mono">Students Placed</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-white mb-1">3,500+</div>
+                    <div class="text-xs text-gray-500 uppercase tracking-wider font-mono">Offers Made</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-white mb-1">82K</div>
+                    <div class="text-xs text-gray-500 uppercase tracking-wider font-mono">Avg Salary</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="problem" class="py-24 px-6 relative border-t border-white/5 bg-[#08080a]">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <span class="font-mono text-gray-500 text-sm tracking-widest uppercase block mb-3">The Real Problem</span>
+                <h2 class="text-3xl md:text-5xl font-bold mb-4 tracking-tight">The job search has become a full-time job.</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto text-lg">Most candidates are doing it entirely alone — burning hours, confidence, and time.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="clean-card p-8 reveal">
+                    <div class="font-mono text-3xl text-white/20 font-bold mb-4">01</div>
+                    <h3 class="text-xl font-bold mb-3 tracking-tight">Applying but not hearing back</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Your resume may not align with the role. Your LinkedIn may not include the right keywords. Your projects may not clearly demonstrate your technical ability.</p>
+                </div>
+                <div class="clean-card p-8 reveal delay-100">
+                    <div class="font-mono text-3xl text-white/20 font-bold mb-4">02</div>
+                    <h3 class="text-xl font-bold mb-3 tracking-tight">Getting interviews but not converting</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">You may be struggling to explain your projects, handle technical questions, structure behavioral answers, or communicate your value clearly under pressure.</p>
+                </div>
+                <div class="clean-card p-8 reveal delay-200">
+                    <div class="font-mono text-3xl text-white/20 font-bold mb-4">03</div>
+                    <h3 class="text-xl font-bold mb-3 tracking-tight">Too many tools, still feeling alone</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">You are using resume checkers, LinkedIn tips, YouTube prep videos — but without a human in your corner, it still feels like guessing in the dark.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="solution" class="py-24 px-6 relative">
+        <div class="max-w-6xl mx-auto">
+            <div class="mb-16 text-center reveal">
+                <span class="font-mono text-accentTeal text-sm tracking-widest uppercase block mb-3">Not Another Tool</span>
+                <h2 class="text-3xl md:text-5xl font-bold mb-4 tracking-tight">A team in your corner.</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Cogent Career Accelerator combines human-reviewed career services, interview preparation, role-matched application support, and focused micro-upskilling.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <div class="clean-card p-8 flex flex-col h-full reveal hover:border-accentTeal/30 group">
+                    <div class="flex items-center justify-between mb-8">
+                        <i class="fa-solid fa-rocket text-2xl text-accentTeal"></i>
+                        <span class="font-mono text-xs text-accentTeal/70 uppercase tracking-widest bg-accentTeal/10 px-3 py-1 rounded-full border border-accentTeal/20">Pillar 01</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 tracking-tight">Apply</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Application support for eligible candidates. We help identify relevant roles, tailor application materials, and reduce the repetitive work that drains time and confidence.
+                    </p>
+                </div>
+
+                <div class="clean-card p-8 flex flex-col h-full reveal delay-100 hover:border-accentPurple/30 group">
+                    <div class="flex items-center justify-between mb-8">
+                        <i class="fa-solid fa-bullseye text-2xl text-accentPurple"></i>
+                        <span class="font-mono text-xs text-accentPurple/70 uppercase tracking-widest bg-accentPurple/10 px-3 py-1 rounded-full border border-accentPurple/20">Pillar 02</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 tracking-tight">Prepare</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Resume, LinkedIn, GitHub, technical test feedback, mock interviews, behavioral prep, and role-specific practice — with human reviewers, not automated templates.
+                    </p>
+                </div>
+
+                <div class="clean-card p-8 flex flex-col h-full reveal delay-200 hover:border-mutedGold/30 group">
+                    <div class="flex items-center justify-between mb-8">
+                        <i class="fa-solid fa-bolt text-2xl text-mutedGold"></i>
+                        <span class="font-mono text-xs text-mutedGold/70 uppercase tracking-widest bg-mutedGold/10 px-3 py-1 rounded-full border border-mutedGold/20">Pillar 03</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 tracking-tight">Upskill</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Short, focused micro-courses in high-demand areas — AI, cybersecurity, LLM applications, RAG, graph databases, and Excel with AI.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="py-24 px-6 relative border-y border-white/5 bg-[#08080a]">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <span class="font-mono text-gray-500 text-sm tracking-widest uppercase block mb-3">The Process</span>
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 tracking-tight">Five Steps.</h2>
+                <p class="text-gray-400 leading-relaxed">Tell us where you are. We'll help you get where you need to be. The goal is simple: to help you show up as a clearer, stronger, and better-prepared candidate.</p>
+            </div>
+
+            <div class="relative timeline-line pl-12 space-y-8 font-sans">
+                <div class="relative clean-card p-6 reveal">
+                    <div class="absolute -left-[30px] top-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-white z-10"></div>
+                    <div class="font-mono text-xs text-gray-500 mb-1 tracking-widest">STEP 1</div>
+                    <h4 class="text-base font-bold text-white mb-1">Tell us your current profile and goal</h4>
+                    <p class="text-sm text-gray-400">Share your resume, LinkedIn, GitHub, target roles, and biggest job-search blocker.</p>
+                </div>
+                
+                <div class="relative clean-card p-6 reveal">
+                    <div class="absolute -left-[30px] top-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-white z-10"></div>
+                    <div class="font-mono text-xs text-gray-500 mb-1 tracking-widest">STEP 2</div>
+                    <h4 class="text-base font-bold text-white mb-1">Get a career-readiness view</h4>
+                    <p class="text-sm text-gray-400">We review where your resume, LinkedIn, GitHub, skills, and interview prep stand today.</p>
+                </div>
+
+                <div class="relative clean-card p-6 reveal">
+                    <div class="absolute -left-[30px] top-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-white z-10"></div>
+                    <div class="font-mono text-xs text-gray-500 mb-1 tracking-widest">STEP 3</div>
+                    <h4 class="text-base font-bold text-white mb-1">Choose the right support path</h4>
+                    <p class="text-sm text-gray-400">Pick career services, micro-upskilling, application support, or a combined plan.</p>
+                </div>
+
+                <div class="relative clean-card p-6 reveal">
+                    <div class="absolute -left-[30px] top-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-white z-10"></div>
+                    <div class="font-mono text-xs text-gray-500 mb-1 tracking-widest">STEP 4</div>
+                    <h4 class="text-base font-bold text-white mb-1">Work with human reviewers and coaches</h4>
+                    <p class="text-sm text-gray-400">Your profile and preparation are reviewed by people, not automated templates.</p>
+                </div>
+
+                <div class="relative clean-card p-6 reveal border-accentPurple/30 bg-accentPurple/5">
+                    <div class="absolute -left-[30px] top-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-accentPurple z-10"></div>
+                    <div class="font-mono text-xs text-accentPurple mb-1 tracking-widest">STEP 5</div>
+                    <h4 class="text-base font-bold text-white mb-1">Keep improving through the process</h4>
+                    <p class="text-sm text-gray-300">As your target roles become clearer, your materials and interview stories get refined.</p>
+                </div>
+            </div>
+            
+            <div class="mt-16 text-center reveal">
+                <a href="#assessments" class="px-8 py-3 bg-white text-black font-semibold rounded-full hover:bg-gray-200 transition text-sm">Get Free Career Audit</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="py-24 px-6 relative">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <span class="font-mono text-gray-500 text-sm tracking-widest uppercase block mb-3">Honest Pricing</span>
+                <h2 class="text-3xl md:text-5xl font-bold mb-4 tracking-tight">Choose the support you need.</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Flexible plans and expert prep. No hidden fees. Build the career support plan that fits your goal.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
+                <div class="clean-card p-8 reveal">
+                    <h3 class="text-xl font-bold mb-2">Interview Accelerator</h3>
+                    <p class="text-sm text-gray-400 mb-6 h-10">For skilled coders not getting interview invites.</p>
+                    <div class="mb-8"><span class="text-4xl font-bold tracking-tight">$499</span></div>
+                    <a href="#" class="block w-full py-3 text-center border border-white/20 hover:bg-white/5 transition rounded-full text-sm font-semibold mb-8 text-white">Start Getting Calls</a>
+                    
+                    <div class="space-y-4 text-sm text-gray-300">
+                        <div class="flex items-start gap-3"><i class="fa-solid fa-check text-white mt-1 opacity-50"></i> <div><strong class="text-white">Resume/CV:</strong> 3 human rewrites</div></div>
+                        <div class="flex items-start gap-3"><i class="fa-solid fa-check text-white mt-1 opacity-50"></i> <div><strong class="text-white">Cover Letter:</strong> 1 custom aligned letter</div></div>
+                        <div class="flex items-start gap-3"><i class="fa-solid fa-check text-white mt-1 opacity-50"></i> <div><strong class="text-white">LinkedIn:</strong> Profile overhaul & keyword map</div></div>
+                        <div class="flex items-start gap-3"><i class="fa-solid fa-check text-white mt-1 opacity-50"></i> <div><strong class="text-white">GitHub:</strong> Repo video audit + cleanup notes</div></div>
+                        <div class="flex items-start gap-3"><i class="fa-solid fa-check text-white mt-1 opacity-50"></i> <div><strong class="text-white">Tech Tests:</strong> 1 senior-graded async test</div></div>
+                        <div class="flex items-start gap-3"><i class="fa-solid fa-check text-white mt-1 opacity-50"></i> <div><strong class="text-white">Behavioral:</strong> 60-min story session + STAR</div></div>
+                    </div>
+                </div>
+
+                <div class="clean-card p-8 reveal delay-100 border-white/30 relative">
+                    <div class="absolute -top-3 left-1/2 -translate-x-1/2 px-4 py-1 bg-white text-black rounded-full text-[10px] font-bold tracking-widest uppercase">MOST POPULAR</div>
+                    <h3 class="text-xl font-bold mb-2">Offer Builder</h3>
+                    <p class="text-sm text-gray-400 mb-6 h-10">For candidates getting interviews but not closing.</p>
+                    <div class="mb-8"><span class="text-4xl font-bold tracking-tight">$899</span></div>
+                    <a href="#" class="block w-full py-3 text-center bg-white text-black hover:bg-gray-200 transition rounded-full text-sm font-semibold mb-8">Build My Strategy</a>
+                    
+                    <div class="space-y-4 text-sm text-gray-300">
+                        <div class="flex items-start gap-3"><i class="fa-solid fa-check text-white mt-1 opacity-50"></i> <div><strong class="text-white">Resume/CV:</strong> Targeted rewrite tailored to 1 JD</div></div>
+                        <div class="flex items-start gap-3"><i class="fa-solid fa-check text-white mt-1 opacity-50"></i> <div><strong class="text-white">Cover Letter:</strong> 5 custom drafts</div></div>
+                        <div class="flex items-start gap-3"><i class="fa-solid fa-check text-white mt-1 opacity-50"></i> <div><strong class="text-white">LinkedIn:</strong> Recruiter magnet setup</div></div>
+                        <div class="flex items-start gap-3"><i class="fa-solid fa-check text-white mt-1 opacity-50"></i> <div><strong class="text-white">GitHub:</strong> Repo upgrade + rewritten README</div></div>
+                        <div class="flex items-start gap-3"><i class="fa-solid fa-check text-white mt-1 opacity-50"></i> <div><strong class="text-white">Tech Tests:</strong> 2 async tests + gap notes</div></div>
+                        <div class="flex items-start gap-3"><i class="fa-solid fa-check text-white mt-1 opacity-50"></i> <div><strong class="text-white">Interviews:</strong> 2 live mock sessions</div></div>
+                        <div class="flex items-start gap-3"><i class="fa-solid fa-check text-white mt-1 opacity-50"></i> <div><strong class="text-white">Behavioral:</strong> Target-role story tuning</div></div>
+                    </div>
+                </div>
+
+                <div class="clean-card p-8 reveal delay-200">
+                    <h3 class="text-xl font-bold mb-2">Offer Accelerator</h3>
+                    <p class="text-sm text-gray-400 mb-6 h-10">For competitive roles and high-pressure loops.</p>
+                    <div class="mb-8"><span class="text-4xl font-bold tracking-tight">$1300</span></div>
+                    <a href="#" class="block w-full py-3 text-center border border-white/20 hover:bg-white/5 transition rounded-full text-sm font-semibold mb-8 text-white">Prepare For Dream Role</a>
+                    
+                    <div class="space-y-4 text-sm text-gray-300">
+                        <div class="flex items-start gap-3"><i class="fa-solid fa-check text-white mt-1 opacity-50"></i> <div><strong class="text-white">Resume/CV:</strong> 5 targeted resumes (30-day tuning)</div></div>
+                        <div class="flex items-start gap-3"><i class="fa-solid fa-check text-white mt-1 opacity-50"></i> <div><strong class="text-white">Cover Letter:</strong> Strategy suite</div></div>
+                        <div class="flex items-start gap-3"><i class="fa-solid fa-check text-white mt-1 opacity-50"></i> <div><strong class="text-white">LinkedIn:</strong> Network validation + SSI boost</div></div>
+                        <div class="flex items-start gap-3"><i class="fa-solid fa-check text-white mt-1 opacity-50"></i> <div><strong class="text-white">GitHub:</strong> Codebase deep dive</div></div>
+                        <div class="flex items-start gap-3"><i class="fa-solid fa-check text-white mt-1 opacity-50"></i> <div><strong class="text-white">Tech Tests:</strong> 3 async tests + scorecard</div></div>
+                        <div class="flex items-start gap-3"><i class="fa-solid fa-check text-white mt-1 opacity-50"></i> <div><strong class="text-white">Interviews:</strong> 2 live sessions + company drill</div></div>
+                        <div class="flex items-start gap-3"><i class="fa-solid fa-check text-white mt-1 opacity-50"></i> <div><strong class="text-white">Behavioral:</strong> Amazon LPs prep + Negotiation</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="assessments" class="py-24 px-6 relative border-t border-white/5 bg-[#08080a]">
+        <div class="max-w-6xl mx-auto">
+            <div class="mb-16 text-center reveal">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4 tracking-tight">Free Assessment Tools</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Find your career gap. Close it faster. Understand what is blocking your next interview or offer.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="clean-card p-8 reveal">
+                    <div class="font-mono text-xs text-gray-500 mb-3 border border-white/10 w-fit px-2 py-1 rounded">3–5 min</div>
+                    <h3 class="text-xl font-bold mb-2 tracking-tight">Career Readiness Score</h3>
+                    <p class="text-sm text-gray-400 mb-6">Check how ready your profile is across resume, LinkedIn, GitHub, interview skills, and application strategy.</p>
+                    <a href="#" class="text-white hover:text-gray-300 text-sm font-semibold transition border-b border-white/30 pb-0.5">Check My Career Score &rarr;</a>
+                </div>
+
+                <div class="clean-card p-8 reveal delay-100">
+                    <div class="font-mono text-xs text-gray-500 mb-3 border border-white/10 w-fit px-2 py-1 rounded">3–5 min</div>
+                    <h3 class="text-xl font-bold mb-2 tracking-tight">Resume Match Checker</h3>
+                    <p class="text-sm text-gray-400 mb-6">Check whether your resume matches the job description you are targeting and discover missing keywords.</p>
+                    <a href="#" class="text-white hover:text-gray-300 text-sm font-semibold transition border-b border-white/30 pb-0.5">Check My Resume Match &rarr;</a>
+                </div>
+
+                <div class="clean-card p-8 reveal delay-200">
+                    <div class="font-mono text-xs text-gray-500 mb-3 border border-white/10 w-fit px-2 py-1 rounded">2–4 min</div>
+                    <h3 class="text-xl font-bold mb-2 tracking-tight">Interview Call Diagnosis</h3>
+                    <p class="text-sm text-gray-400 mb-6">Applying but not hearing back? Find out whether your resume, LinkedIn, or strategy is holding you back.</p>
+                    <a href="#" class="text-white hover:text-gray-300 text-sm font-semibold transition border-b border-white/30 pb-0.5">Find Out Why &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t border-white/10 py-16 px-6 bg-[#050505] relative">
+        <div class="max-w-7xl mx-auto text-center reveal">
+            <h2 class="text-3xl md:text-4xl font-bold mb-8 tracking-tight">You don't have to do this alone.</h2>
+            
+            <a href="#assessments" class="inline-flex px-8 py-3.5 bg-white text-black font-semibold rounded-full hover:bg-gray-200 transition mb-12 text-sm">
+                Get a Free Career Audit
+            </a>
+
+            <div class="flex flex-wrap justify-center gap-8 text-sm text-gray-400 mb-12">
+                <a href="#" class="hover:text-white transition">Services</a>
+                <a href="#pricing" class="hover:text-white transition">Pricing</a>
+                <a href="#assessments" class="hover:text-white transition">Free Tools</a>
+                <a href="#" class="hover:text-white transition">Outcomes</a>
+                <a href="#" class="hover:text-white transition">FAQ</a>
+            </div>
+            
+            <div class="text-xs text-gray-600 font-mono border-t border-white/5 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+                <div>
+                    &copy; 2026 Cogent Career Accelerator. A Cogent Infotech Division.
+                </div>
+                <div class="flex gap-4 opacity-50">
+                    <a href="#" class="hover:text-white transition"><i class="fa-brands fa-linkedin text-lg"></i></a>
+                    <a href="#" class="hover:text-white transition"><i class="fa-brands fa-x-twitter text-lg"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const reveals = document.querySelectorAll(".reveal");
+            const revealOnScroll = () => {
+                for (let i = 0; i < reveals.length; i++) {
+                    const windowHeight = window.innerHeight;
+                    const elementTop = reveals[i].getBoundingClientRect().top;
+                    const elementVisible = 50; 
+                    if (elementTop < windowHeight - elementVisible) {
+                        reveals[i].classList.add("active");
+                    }
+                }
+            };
+            window.addEventListener("scroll", revealOnScroll);
+            revealOnScroll(); 
+        });
+    </script>
+</body>
+</html>
